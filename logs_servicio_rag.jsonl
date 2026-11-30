@@ -1,0 +1,17 @@
+{"ts": "2026-11-30T01:02:06+00:00", "evento": "indice_creado", "trace_id": null, "n_chunks": 16, "agregados": 16, "eliminados": 0}
+{"ts": "2026-11-30T01:03:00+00:00", "evento": "indice_reutilizado", "trace_id": "trace-7d10b384", "n_chunks": 16, "agregados": 0, "eliminados": 0}
+{"ts": "2026-11-30T01:03:00+00:00", "evento": "consulta_recibida", "trace_id": "trace-7d10b384", "pregunta_len": 70, "pregunta_hash": "17308e9d621a"}
+{"ts": "2026-11-30T01:03:01+00:00", "evento": "documentos_recuperados", "trace_id": "trace-7d10b384", "n": 3, "ids": ["manual_asignacion_carga-s4-b8ba534cad65", "manual_asignacion_carga-s2-59485fd7f3b7", "manual_asignacion_carga-s4-a5db1779c15e"]}
+{"ts": "2026-11-30T01:03:01+00:00", "evento": "prompt_armado", "trace_id": "trace-7d10b384", "prompt_version": "0b2080ea56c7", "contexto_chars": 977}
+{"ts": "2026-11-30T01:03:03+00:00", "evento": "consumo_llm", "trace_id": "trace-7d10b384", "modo": "real", "modelo": "gemini-3.5-flash-lite", "input_tokens": 569, "output_tokens": 277, "origen_tokens": "usage_metadata"}
+{"ts": "2026-11-30T01:03:03+00:00", "evento": "validacion_calculo", "trace_id": "trace-7d10b384", "vehiculo": "R15", "carga": "P-2494", "maximo_calculado": 22, "limitante": "geometria", "cifras_modelo": [1, 13, 2, 22, 22], "coincide": true}
+{"ts": "2026-11-30T01:03:03+00:00", "evento": "latencia_costo", "trace_id": "trace-7d10b384", "modo": "real", "tiempo_ms": {"recuperacion": 1047.69, "armado_prompt": 1.36, "generacion": 1878.0}, "tiempo_total_ms": 2927.05, "costo_usd": 0.000863}
+{"ts": "2026-11-30T01:03:03+00:00", "evento": "respuesta_generada", "trace_id": "trace-7d10b384", "chars": 1273, "respuesta_hash": "2e07c77a266d", "citas": [1, 2, 3], "requiere_revision_humana": false}
+{"ts": "2026-11-30T01:09:21+00:00", "evento": "indice_reutilizado", "trace_id": "trace-42a523e6", "n_chunks": 16, "agregados": 0, "eliminados": 0}
+{"ts": "2026-11-30T01:09:21+00:00", "evento": "consulta_recibida", "trace_id": "trace-42a523e6", "pregunta_len": 70, "pregunta_hash": "17308e9d621a"}
+{"ts": "2026-11-30T01:09:22+00:00", "evento": "documentos_recuperados", "trace_id": "trace-42a523e6", "n": 3, "ids": ["manual_asignacion_carga-s4-b8ba534cad65", "manual_asignacion_carga-s2-59485fd7f3b7", "manual_asignacion_carga-s4-a5db1779c15e"]}
+{"ts": "2026-11-30T01:09:22+00:00", "evento": "prompt_armado", "trace_id": "trace-42a523e6", "prompt_version": "0b2080ea56c7", "contexto_chars": 977}
+{"ts": "2026-11-30T01:09:24+00:00", "evento": "consumo_llm", "trace_id": "trace-42a523e6", "modo": "real", "modelo": "gemini-3.5-flash-lite", "input_tokens": 569, "output_tokens": 195, "origen_tokens": "usage_metadata"}
+{"ts": "2026-11-30T01:09:24+00:00", "evento": "validacion_calculo", "trace_id": "trace-42a523e6", "vehiculo": "R15", "carga": "P-2494", "maximo_calculado": 22, "limitante": "geometria", "cifras_modelo": [1, 13, 2, 22, 22], "coincide": true}
+{"ts": "2026-11-30T01:09:24+00:00", "evento": "latencia_costo", "trace_id": "trace-42a523e6", "modo": "real", "tiempo_ms": {"recuperacion": 1232.85, "armado_prompt": 0.3, "generacion": 1947.96}, "tiempo_total_ms": 3181.12, "costo_usd": 0.000658}
+{"ts": "2026-11-30T01:09:24+00:00", "evento": "respuesta_generada", "trace_id": "trace-42a523e6", "chars": 946, "respuesta_hash": "0770edc6306e", "citas": [1, 2, 3], "requiere_revision_humana": false}

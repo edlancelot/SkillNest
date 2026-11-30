@@ -1,0 +1,17 @@
+Fecha: 2026-11-29
+Modo: real (models/gemini-embedding-001)
+Configuracion: chunk_size=400, chunk_overlap=60, chunks=16
+
+k=1 | P=0.75 (max posible 1.00) | R=0.56 | F1=0.62
+k=2 | P=0.62 (max posible 0.69) | R=0.94 | F1=0.73
+k=3 | P=0.46 (max posible 0.46) | R=1.00 | F1=0.61
+
+k=3 P=0.33 R=1.00 F1=0.50 dist_min=0.358 | ¿Cuáles son las medidas interiores y la capacidad máxima de la rampla R15?
+k=3 P=0.33 R=1.00 F1=0.50 dist_min=0.416 | ¿Cuántas cajas P-400 caben en el camión C6 y qué factor limita la carga?
+k=3 P=0.67 R=1.00 F1=0.80 dist_min=0.368 | ¿Cuántos pallets caben en la rampla R15 sin apilar y cuánta holgura queda bajo el techo?
+k=3 P=0.33 R=1.00 F1=0.50 dist_min=0.414 | ¿Qué debo hacer si no conozco la altura del pallet?
+k=3 P=0.33 R=1.00 F1=0.50 dist_min=0.377 | ¿Cuánto pesa un pallet cargado con producto P-2494 y cuánto pesa una caja P-400?
+k=3 P=0.33 R=1.00 F1=0.50 dist_min=0.454 | ¿Se pueden apilar pallets dentro de la rampla?
+k=3 P=0.67 R=1.00 F1=0.80 dist_min=0.433 | ¿En qué andenes puede cargar el camión rígido C6?
+k=3 P=0.67 R=1.00 F1=0.80 dist_min=0.359 | ¿Qué vehículo se asigna a una carga grande de más de 5 m3?
+k=3 P=0.00 R=n/a F1=0.00 dist_min=0.523 | ¿Cuál es el costo del flete por kilómetro de la rampla R15?

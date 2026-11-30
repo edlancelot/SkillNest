@@ -1,0 +1,325 @@
+{
+  "fecha": "2026-11-29",
+  "modo": "real (models/gemini-embedding-001)",
+  "configuracion": "chunk_size=400, chunk_overlap=60, chunks=16",
+  "resumen_por_k": {
+    "1": {
+      "precision": 0.75,
+      "recall": 0.562,
+      "f1": 0.625,
+      "precision_maxima_posible": 1.0
+    },
+    "2": {
+      "precision": 0.625,
+      "recall": 0.938,
+      "f1": 0.729,
+      "precision_maxima_posible": 0.688
+    },
+    "3": {
+      "precision": 0.458,
+      "recall": 1.0,
+      "f1": 0.613,
+      "precision_maxima_posible": 0.458
+    }
+  },
+  "casos": [
+    {
+      "pregunta": "¿Cuáles son las medidas interiores y la capacidad máxima de la rampla R15?",
+      "relevantes": [
+        "manual_asignacion_carga-s1-c183f3c4d119"
+      ],
+      "recuperados": [
+        "manual_asignacion_carga-s1-c183f3c4d119",
+        "manual_asignacion_carga-s4-b8ba534cad65",
+        "manual_asignacion_carga-s4-a5db1779c15e"
+      ],
+      "distancias": [
+        0.3576,
+        0.4673,
+        0.5571
+      ],
+      "por_k": {
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667
+        },
+        "3": {
+          "precision": 0.333,
+          "recall": 1.0,
+          "f1": 0.5
+        }
+      }
+    },
+    {
+      "pregunta": "¿Cuántas cajas P-400 caben en el camión C6 y qué factor limita la carga?",
+      "relevantes": [
+        "manual_asignacion_carga-s4-a5db1779c15e"
+      ],
+      "recuperados": [
+        "manual_asignacion_carga-s4-a5db1779c15e",
+        "manual_asignacion_carga-s1-287c19d0111b",
+        "manual_asignacion_carga-s5-8b82d30ee5d9"
+      ],
+      "distancias": [
+        0.4159,
+        0.5716,
+        0.589
+      ],
+      "por_k": {
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667
+        },
+        "3": {
+          "precision": 0.333,
+          "recall": 1.0,
+          "f1": 0.5
+        }
+      }
+    },
+    {
+      "pregunta": "¿Cuántos pallets caben en la rampla R15 sin apilar y cuánta holgura queda bajo el techo?",
+      "relevantes": [
+        "manual_asignacion_carga-s4-a5db1779c15e",
+        "manual_asignacion_carga-s4-b8ba534cad65"
+      ],
+      "recuperados": [
+        "manual_asignacion_carga-s4-b8ba534cad65",
+        "manual_asignacion_carga-s1-c183f3c4d119",
+        "manual_asignacion_carga-s4-a5db1779c15e"
+      ],
+      "distancias": [
+        0.368,
+        0.4602,
+        0.4891
+      ],
+      "por_k": {
+        "1": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.667
+        },
+        "2": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "3": {
+          "precision": 0.667,
+          "recall": 1.0,
+          "f1": 0.8
+        }
+      }
+    },
+    {
+      "pregunta": "¿Qué debo hacer si no conozco la altura del pallet?",
+      "relevantes": [
+        "manual_asignacion_carga-s2-59485fd7f3b7"
+      ],
+      "recuperados": [
+        "manual_asignacion_carga-s2-59485fd7f3b7",
+        "manual_asignacion_carga-s3-929e8704c49a",
+        "manual_asignacion_carga-s4-b8ba534cad65"
+      ],
+      "distancias": [
+        0.4139,
+        0.4162,
+        0.4824
+      ],
+      "por_k": {
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667
+        },
+        "3": {
+          "precision": 0.333,
+          "recall": 1.0,
+          "f1": 0.5
+        }
+      }
+    },
+    {
+      "pregunta": "¿Cuánto pesa un pallet cargado con producto P-2494 y cuánto pesa una caja P-400?",
+      "relevantes": [
+        "manual_asignacion_carga-s2-103133baa245"
+      ],
+      "recuperados": [
+        "manual_asignacion_carga-s2-59485fd7f3b7",
+        "manual_asignacion_carga-s2-103133baa245",
+        "manual_asignacion_carga-s4-b8ba534cad65"
+      ],
+      "distancias": [
+        0.3765,
+        0.3871,
+        0.4807
+      ],
+      "por_k": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667
+        },
+        "3": {
+          "precision": 0.333,
+          "recall": 1.0,
+          "f1": 0.5
+        }
+      }
+    },
+    {
+      "pregunta": "¿Se pueden apilar pallets dentro de la rampla?",
+      "relevantes": [
+        "manual_asignacion_carga-s3-87ce7509e433"
+      ],
+      "recuperados": [
+        "manual_asignacion_carga-s4-b8ba534cad65",
+        "manual_asignacion_carga-s3-87ce7509e433",
+        "manual_asignacion_carga-s3-929e8704c49a"
+      ],
+      "distancias": [
+        0.4537,
+        0.4929,
+        0.5179
+      ],
+      "por_k": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667
+        },
+        "3": {
+          "precision": 0.333,
+          "recall": 1.0,
+          "f1": 0.5
+        }
+      }
+    },
+    {
+      "pregunta": "¿En qué andenes puede cargar el camión rígido C6?",
+      "relevantes": [
+        "manual_asignacion_carga-s6-0e6e89bf5e7a",
+        "manual_asignacion_carga-s6-a915561b47a7"
+      ],
+      "recuperados": [
+        "manual_asignacion_carga-s6-0e6e89bf5e7a",
+        "manual_asignacion_carga-s6-a915561b47a7",
+        "manual_asignacion_carga-s1-287c19d0111b"
+      ],
+      "distancias": [
+        0.4327,
+        0.4853,
+        0.4915
+      ],
+      "por_k": {
+        "1": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.667
+        },
+        "2": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "3": {
+          "precision": 0.667,
+          "recall": 1.0,
+          "f1": 0.8
+        }
+      }
+    },
+    {
+      "pregunta": "¿Qué vehículo se asigna a una carga grande de más de 5 m3?",
+      "relevantes": [
+        "manual_asignacion_carga-s5-8b82d30ee5d9",
+        "manual_asignacion_carga-s5-f8af1a0fc8d3"
+      ],
+      "recuperados": [
+        "manual_asignacion_carga-s5-f8af1a0fc8d3",
+        "manual_asignacion_carga-s5-8b82d30ee5d9",
+        "manual_asignacion_carga-s7-749110b2c9fd"
+      ],
+      "distancias": [
+        0.3593,
+        0.3743,
+        0.5744
+      ],
+      "por_k": {
+        "1": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.667
+        },
+        "2": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "3": {
+          "precision": 0.667,
+          "recall": 1.0,
+          "f1": 0.8
+        }
+      }
+    },
+    {
+      "pregunta": "¿Cuál es el costo del flete por kilómetro de la rampla R15?",
+      "relevantes": [],
+      "recuperados": [
+        "manual_asignacion_carga-s1-c183f3c4d119",
+        "manual_asignacion_carga-s4-b8ba534cad65",
+        "manual_asignacion_carga-s6-a915561b47a7"
+      ],
+      "distancias": [
+        0.523,
+        0.6018,
+        0.6768
+      ],
+      "por_k": {
+        "1": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "2": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      }
+    }
+  ]
+}

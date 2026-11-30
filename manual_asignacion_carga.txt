@@ -1,0 +1,54 @@
+# Manual de Asignación de Carga y Despacho - Centro de Distribución v1.3
+
+## 1. Flota de Camiones y Ramplas
+El centro de distribución opera con dos tipos de vehículo. Todas las medidas son interiores y se expresan en milímetros.
+- Camión rígido C6: largo interior 6000 mm, ancho interior 2400 mm y alto interior 2400 mm. Capacidad máxima de carga: 8000 kg. Altura del piso de carga respecto del suelo: 1000 mm.
+- Rampla R15 (semirremolque): largo interior 15685 mm, ancho interior 2507 mm y alto interior 2599 mm. Capacidad máxima de carga: 25000 kg. Altura del piso de la rampla respecto del suelo: 1200 mm.
+Ningún vehículo puede despacharse con un peso total superior a su capacidad máxima de carga.
+
+## 2. Pallets y Productos
+- Pallet estándar: base de 1400 mm de largo por 1200 mm de ancho y 100 mm de alto. Peso del pallet vacío: 25 kg.
+- Producto P-2494 (paletizado): unidad de 2494 mm de alto que viaja siempre sobre un pallet estándar. Peso de cada pallet cargado con producto: 800 kg.
+- Producto P-400 (caja suelta): caja de 400 mm de largo, 300 mm de ancho y 250 mm de alto. Peso por caja: 12 kg.
+La altura del producto P-2494 no incluye la altura del pallet. Si la altura del pallet no se conoce, se debe solicitar ese dato antes de calcular la capacidad vertical.
+
+## 3. Reglas de Carga
+- Las cargas deben quedar completamente dentro del vehículo, sin sobresalir ni superponerse.
+- Las cajas sueltas pueden rotarse en cualquiera de sus tres ejes.
+- Los pallets solo se ubican sobre el piso y pueden girarse en el plano horizontal (1400 mm a lo largo o 1200 mm a lo largo).
+- Está prohibido apilar pallets salvo autorización escrita del jefe de bodega.
+- La altura total de un pallet cargado es la suma de la altura del pallet más la altura del producto, y debe ser menor o igual al alto interior del vehículo.
+- El límite teórico por área o por volumen no es una distribución factible: solo indica un máximo que no siempre se puede alcanzar.
+- Toda cifra calculada es una estimación geométrica. Solo el plan de carga confirmado por el jefe de bodega es una distribución validada.
+
+## 4. Cálculo de Capacidad
+La capacidad de un vehículo para una carga es el menor valor entre el límite geométrico y el límite por peso.
+- Límite geométrico: cantidad de unidades que caben físicamente según sus dimensiones y orientaciones permitidas.
+- Límite por peso: capacidad máxima de carga dividida por el peso de cada unidad, redondeado hacia abajo.
+Ejemplo C6 con cajas P-400: por volumen caben hasta 1152 cajas, pero por peso solo 666 (8000 kg / 12 kg). La capacidad es 666 cajas con un peso total de 7992 kg; el factor limitante es el peso.
+Ejemplo R15 con pallets P-2494:
+- Con 1400 mm en el sentido del largo caben 11 filas (15400 mm de 15685 mm, sobran 285 mm) de 2 pallets a lo ancho (2400 mm de 2507 mm, sobran 107 mm), es decir 22 pallets.
+- Con 1200 mm en el sentido del largo caben 13 filas de 1 pallet, es decir 13 pallets.
+- La altura total es 2594 mm (100 + 2494), con 5 mm de holgura bajo el techo.
+- Peso total de 22 pallets: 17600 kg, dentro de los 25000 kg. La capacidad es 22 pallets y el factor limitante es la geometría.
+La altura máxima de pallet permitida para el producto P-2494 en la rampla R15 es 105 mm (2599 - 2494).
+
+## 5. Clasificación de Carga y Asignación de Vehículo
+La carga se clasifica según su volumen total en metros cúbicos:
+- Pequeña: hasta 2 m3.
+- Mediana: más de 2 m3 y hasta 5 m3.
+- Grande: más de 5 m3.
+Las cargas pequeñas y medianas se asignan preferentemente al camión rígido C6. Las cargas grandes y toda carga paletizada de producto P-2494 se asignan a la rampla R15. Si la carga supera la capacidad de un vehículo, se divide en varios despachos.
+
+## 6. Andenes de Carga
+El centro cuenta con tres andenes. La altura del andén debe coincidir con la altura del piso del vehículo; se tolera una diferencia máxima de 100 mm, que se compensa con la plataforma niveladora.
+- Andén 1: altura 1000 mm. Compatible con el camión rígido C6.
+- Andén 2: altura 1200 mm. Compatible con la rampla R15.
+- Andén 3: altura 1100 mm. Compatible con la rampla R15 y con el camión C6, en ambos casos usando la plataforma niveladora.
+Un vehículo solo puede asignarse a un andén disponible y compatible con la altura de su piso.
+
+## 7. Validación y Despacho
+- Antes de despachar, el sistema valida en código que la cantidad de unidades por el peso unitario no supere la capacidad máxima del vehículo.
+- También valida que las dimensiones y la altura total de la carga quepan en el interior del vehículo.
+- Si la cifra propuesta no coincide con el cálculo, la asignación queda retenida para revisión humana.
+- El jefe de bodega confirma el plan de carga final. Si el sistema no está disponible, realiza la asignación de forma manual con este mismo manual.
