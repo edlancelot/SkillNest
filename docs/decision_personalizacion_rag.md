@@ -1,6 +1,6 @@
 # Decision de personalizacion: asistente de asignacion de carga (Gate 2)
 
-> Alcance: este documento decide para el servicio RAG que asiste la asignacion de carga a camiones y ramplas (*Manual de Asignacion de Carga y Despacho v1.3*). La decision anterior ([decision_personalizacion.md](decision_personalizacion.md), PEFT) corresponde al clasificador de errores del Modulo 1.
+> Alcance: este documento decide para el servicio RAG que asiste la asignacion de carga a camiones y ramplas (*Manual de Asignacion de Carga y Despacho v1.3*).
 
 ## 1. El problema
 
